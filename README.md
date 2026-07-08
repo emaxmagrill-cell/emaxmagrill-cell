@@ -242,10 +242,7 @@ Independently scoped and executed a full consulting engagement — from raw Glas
 | Recognition | Details |
 |-------------|---------|
 | **West Point Leadership Award** | Awarded to one outstanding junior per class — exceptional performance across academics, athletics, community service, and leadership character · The Steward School · May 2024 |
-| **National Honor Society** | Academic and character distinction · August 2023 – May 2024 |
-| **HOBY Leadership Conference** | Selected as one of three students school-wide for Hugh O'Brian Youth Leadership Conference |
-| **Merit Promotion — Camp Silver Beach** | Promoted every summer on demonstrated performance across three consecutive seasons |
-| **Sigma Phi Epsilon Risk Management Chair** | Elected to lead risk management for a chapter of 100+ members, overseeing 12 events per semester |
+| **Sigma Phi Risk Management Chair** | Elected to lead risk management for a chapter of 100+ members, overseeing 12 events per semester |
 
 </div>
 
@@ -267,19 +264,6 @@ Independently scoped and executed a full consulting engagement — from raw Glas
 
 ![Excel](https://img.shields.io/badge/Master%20Microsoft%20Excel-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)
 
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/maxmagrill/maxmagrill/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/maxmagrill/maxmagrill/output/github-contribution-grid-snake.svg"/>
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/maxmagrill/maxmagrill/output/github-contribution-grid-snake.svg"/>
-</picture>
-
-</div>
 
 ---
 
@@ -294,11 +278,3 @@ Independently scoped and executed a full consulting engagement — from raw Glas
 </div>
 
 ---
-
-<div align="center">
-
-*"The goal is to turn data into information, and information into insight."* — Carly Fiorina
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer" width="100%"/>
-
-</div>
