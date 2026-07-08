@@ -32,14 +32,7 @@
 
 I'm a rising junior at the **University of Virginia School of Data Science** pursuing a B.S. in Data Science with concentrations in **Analytics & Analytical Accounting**, plus a **General Business Minor from McIntire**.
 
-My work sits at the intersection of rigorous quantitative analysis and strategic consulting — I build end-to-end data pipelines, deploy production-grade applications, and translate complex findings into boardroom-ready recommendations.
-
-Currently building content strategy systems powered by AI for a national nonprofit, running people analytics for enterprise clients, and developing iOS analytics tools as portfolio projects.
-
-**🔍 Open To**
-- Summer 2027 Consulting & Analytics Internships
-- Data Science / Business Analytics roles
-- Richmond, VA market — CapTech, Big 4, Capital One, CarMax
+Currently building content strategy systems powered by AI for a national nonprofit, running people analytics for enterprise clients, and developing iOS analytics tools as a personal projects.
 
 <br clear="right"/>
 
