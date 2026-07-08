@@ -267,41 +267,6 @@ Independently scoped and executed a full consulting engagement — from raw Glas
 
 ![Excel](https://img.shields.io/badge/Master%20Microsoft%20Excel-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)
 
-</div>
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=maxmagrill&show_icons=true&theme=tokyonight&border_color=7C3AED&bg_color=0D0D1A&title_color=A78BFA&text_color=C4B5FD&icon_color=7C3AED&hide_border=false&count_private=true"/>
-<img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=maxmagrill&theme=tokyonight&border=7C3AED&background=0D0D1A&stroke=7C3AED&ring=A78BFA&fire=C4B5FD&currStreakNum=ffffff&sideNums=C4B5FD&currStreakLabel=A78BFA&sideLabels=7C3AED&dates=6D28D9"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=maxmagrill&layout=compact&theme=tokyonight&border_color=7C3AED&bg_color=0D0D1A&title_color=A78BFA&text_color=C4B5FD&hide_border=false&langs_count=8"/>
-
-</div>
-
----
-
-## 🏅 GitHub Trophies
-
-<div align="center">
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=maxmagrill&theme=darkhub&column=7&margin-w=8&margin-h=8&no-bg=true&no-frame=false&title=Stars,Followers,Commits,Repositories,PullRequest,Issues,Reviews)](https://github.com/ryo-ma/github-profile-trophy)
-
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-[![Max's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=maxmagrill&bg_color=0D0D1A&color=A78BFA&line=7C3AED&point=C4B5FD&area=true&area_color=4C1D95&hide_border=false&border_color=7C3AED&custom_title=Contribution%20Activity)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-</div>
-
 ---
 
 ## 🐍 Contribution Snake
@@ -315,32 +280,6 @@ Independently scoped and executed a full consulting engagement — from raw Glas
 </picture>
 
 </div>
-
----
-
-## 🎯 Current Focus
-
-```yaml
-learning:
-  - Advanced ML model evaluation (ROC/AUC, threshold tuning, StratifiedKFold)
-  - Swift / SwiftUI for iOS analytics application development
-  - Financial modeling and accounting analytics (McIntire coursework)
-
-building:
-  - AI-powered content strategy system for DoSomething.org (PwC externship)
-  - Whoop companion analytics app — SwiftUI + SwiftData + Swift Charts
-  - Portfolio of consulting-grade data deliverables for Summer 2027 recruiting
-
-exploring:
-  - Big 4 advisory recruiting — KPMG, PwC, Deloitte, EY
-  - Richmond, VA consulting market — CapTech, 2nd Order Solutions, Capital One
-  - Intersection of data science and management consulting
-
-open_to:
-  - Summer 2027 internships in consulting, analytics, and finance
-  - Informational conversations with practitioners in advisory and data roles
-  - Open source collaboration on data science and analytics tooling
-```
 
 ---
 
